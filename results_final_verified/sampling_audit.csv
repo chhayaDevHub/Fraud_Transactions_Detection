@@ -1,0 +1,5 @@
+Strategy,Normal_Before,Fraud_Before,Normal_After,Fraud_After,Observations_Removed_By_Tomek
+Original training data,181282,302,181282,302,0
+SMOTE,181282,302,181282,181282,0
+Undersampling,181282,302,302,302,0
+SMOTE-Tomek,181282,302,181282,181282,0

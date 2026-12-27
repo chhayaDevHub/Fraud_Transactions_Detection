@@ -1,0 +1,11 @@
+2026-12-07 20:17:31,315 - INFO - Random seed set to 42
+2026-12-07 20:17:31,315 - INFO - Dataset path: data/creditcard.csv
+2026-12-07 20:17:31,316 - INFO - Output folder: C:\Users\dell\Fraud_Transactions_Detection\results_final_verified
+2026-12-07 20:17:31,316 - INFO - Quick mode: False
+2026-12-07 20:17:34,690 - INFO - Model-training rows: 181584 | Fraud cases: 302
+2026-12-07 20:17:34,690 - INFO - Threshold-validation rows: 45396 | Fraud cases: 76
+2026-12-07 20:17:34,690 - INFO - Test rows: 56746 | Fraud cases: 95
+2026-12-07 20:23:35,872 - INFO - Starting model training and evaluation for all configurations.
+2026-12-10 13:47:51,866 - INFO - Model training and evaluation completed.
+2026-12-10 13:48:25,040 - INFO - All experiments completed successfully.
+2026-12-10 13:48:25,041 - INFO - Results saved in: C:\Users\dell\Fraud_Transactions_Detection\results_final_verified

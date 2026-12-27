@@ -1,0 +1,28 @@
+{
+    "Python": "3.13.9",
+    "NumPy": "2.3.5",
+    "Pandas": "2.3.3",
+    "Scikit-learn": "1.8.0",
+    "Imbalanced-learn": "0.14.2",
+    "XGBoost": "3.4.1",
+    "SHAP": "0.54.1",
+    "Random_Seed": 42,
+    "Test_Size": 0.2,
+    "Cross_Validation_Folds": 5,
+    "Primary_Metric": "Average Precision (PR-AUC)",
+    "Duplicate_Removal": true,
+    "Algorithms": [
+        "Logistic Regression",
+        "Decision Tree",
+        "Random Forest",
+        "SVM (linear)",
+        "XGBoost"
+    ],
+    "Strategies": [
+        "No treatment",
+        "Class weight",
+        "SMOTE",
+        "Undersampling",
+        "SMOTE-Tomek"
+    ]
+}

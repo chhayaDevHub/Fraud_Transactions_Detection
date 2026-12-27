@@ -1,0 +1,11 @@
+Model A,Model B,Only A correct,Only B correct,p (exact),p (Holm)
+Logistic Regression,Decision Tree,4,17,0.007197380065917969,0.028789520263671875
+Logistic Regression,Random Forest,1,19,4.00543212890625e-05,0.0002803802490234375
+Logistic Regression,SVM (linear),5,1,0.21875,0.65625
+Logistic Regression,XGBoost,0,22,4.76837158203125e-07,4.291534423828125e-06
+Decision Tree,Random Forest,3,8,0.2265625,0.65625
+Decision Tree,SVM (linear),21,4,0.0009105205535888672,0.005463123321533203
+Decision Tree,XGBoost,0,9,0.00390625,0.01953125
+Random Forest,SVM (linear),23,1,2.9802322387695312e-06,2.384185791015625e-05
+Random Forest,XGBoost,1,5,0.21875,0.65625
+SVM (linear),XGBoost,0,26,2.9802322387695312e-08,2.980232238769531e-07

@@ -1,0 +1,27 @@
+﻿# Dataset and private data
+data/
+*.zip
+
+# Old experiment folders
+results*/
+!results_final_verified/
+!results_final_verified/**
+
+# Large intermediate files
+results_final_verified/prediction_level_results.csv
+results_final_verified/train_test_indices.csv
+results_final_verified/shap_reconciliation.csv
+
+# Temporary and backup files
+__pycache__/
+*.pyc
+*_backup.py
+requirements_original.txt
+code_review_work/
+
+# Local editor settings
+.vscode/
+
+# Secrets
+.env
+.env.*
